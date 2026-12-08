@@ -1,0 +1,205 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Petals Milano</title>
+  <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Libre+Bodoni:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="mystyle.css">
+</head>
+<body>
+
+    <header>
+        <h1>Petals Milano</h1>
+        <nav>
+            <a href="#bouquets">Bouquets</a>
+            <a href="#subscription">Subscription</a>
+            <a href="#season">In season</a>
+            <a href="#our-way">Our way</a>
+            <a href="#order">Order</a>
+            <a href="#contacts">Contacts</a>
+        </nav>
+    </header>
+
+    <main>
+
+        <section class="hero">
+            <img src="imgs/hero.jpg" alt="Pink peonies in a glass vase">
+            <h2>Fresh flowers, no reason needed.</h2>
+            <p>Seasonal bouquets delivered across Milano, the same day.</p>
+            <a href="#order" class="button">Order now</a>
+        </section>
+
+        <section id="bouquets">
+            <h2>The December collection</h2>
+            <p class="intro">One bouquet, any day. For someone you love, or just for you.</p>
+
+            <div class="cards">
+                <article class="bouquet">
+                    <h3>First Snow</h3>
+                    <p class="type">Seasonal bouquet</p>
+                    <p>White anemones, ranunculus and eucalyptus. Quiet and wintery.</p>
+                    <p class="price">&euro;29</p>
+                </article>
+
+                <article class="bouquet">
+                    <h3>Clementine</h3>
+                    <p class="type">Seasonal bouquet</p>
+                    <p>Bright orange ranunculus, like clementines on a December table.</p>
+                    <p class="price">&euro;25</p>
+                </article>
+
+                <article class="bouquet">
+                    <h3>Pomegranate</h3>
+                    <p class="type">Seasonal bouquet</p>
+                    <p>Deep red anemones and dark leaves. Rich and romantic.</p>
+                    <p class="price">&euro;35</p>
+                </article>
+
+                <article class="bouquet">
+                    <h3>Frosted Pink</h3>
+                    <p class="type">Seasonal bouquet</p>
+                    <p>Soft pink ranunculus and Christmas roses, like pink frost.</p>
+                    <p class="price">&euro;29</p>
+                </article>
+            </div>
+
+            <p class="note">Our florists choose the best flowers of the season, so every bouquet is a little different.</p>
+        </section>
+
+        <section id="subscription">
+            <h2>Flowers, every week or every month</h2>
+            <p class="intro">A new seasonal bouquet at your door, as often as you like. Pause or cancel anytime.</p>
+
+            <div class="cards">
+                <article class="plan">
+                    <h3>Every week</h3>
+                    <p class="price">from &euro;25</p>
+                </article>
+
+                <article class="plan">
+                    <h3>Every 2 weeks</h3>
+                    <p class="price">from &euro;27</p>
+                </article>
+
+                <article class="plan">
+                    <h3>Every month</h3>
+                    <p class="price">from &euro;29</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="season">
+            <h2>In season this December</h2>
+            <p class="intro">Winter flowers from the Italian Riviera, picked for you this month.</p>
+
+            <div class="cards">
+                <article class="flower">
+                    <h3>Ranunculus</h3>
+                    <p>Soft layers of petals, like little roses. The star of our winter bouquets.</p>
+                </article>
+
+                <article class="flower">
+                    <h3>Anemones</h3>
+                    <p>Bold colours and a dark heart. Simple and elegant.</p>
+                </article>
+
+                <article class="flower">
+                    <h3>Christmas rose</h3>
+                    <p>The hellebore blooms in the cold. A quiet, romantic winter flower.</p>
+                </article>
+
+                <article class="flower">
+                    <h3>Eucalyptus</h3>
+                    <p>Silver-green leaves with a fresh scent. The perfect winter touch.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="our-way">
+            <h2>Our way</h2>
+
+            <div class="cards">
+                <article>
+                    <h3>Made with taste</h3>
+                    <p>Every bouquet is designed by hand, with care for every detail.</p>
+                </article>
+
+                <article>
+                    <h3>Straight from the field</h3>
+                    <p>Flowers from small growers in northern Italy: fresher, and fairly priced.</p>
+                </article>
+
+                <article>
+                    <h3>Made to order</h3>
+                    <p>We prepare each bouquet only for you. Nothing wasted.</p>
+                </article>
+
+                <article>
+                    <h3>By bike, the same day</h3>
+                    <p>Order by 2 pm, we deliver anywhere in Milano today.</p>
+                </article>
+            </div>
+        </section>
+
+        <section id="order">
+            <h2>Order your flowers</h2>
+
+            <form>
+                <label for="name">Your name</label>
+                <input type="text" id="name" name="name" required>
+
+                <label for="type">How would you like your flowers?</label>
+                <select id="type" name="type">
+                    <option>One bouquet</option>
+                    <option>Subscription &ndash; every week</option>
+                    <option>Subscription &ndash; every 2 weeks</option>
+                    <option>Subscription &ndash; every month</option>
+                </select>
+
+                <label for="bouquet">Choose a bouquet</label>
+                <select id="bouquet" name="bouquet">
+                    <option>First Snow &ndash; &euro;29</option>
+                    <option>Clementine &ndash; &euro;25</option>
+                    <option>Pomegranate &ndash; &euro;35</option>
+                    <option>Frosted Pink &ndash; &euro;29</option>
+                </select>
+
+                <label for="date">Delivery date</label>
+                <input type="date" id="date" name="date" required>
+
+                <label for="message">Message for the card</label>
+                <textarea id="message" name="message" rows="3"></textarea>
+
+                <button type="submit" class="button">Send order</button>
+            </form>
+
+            <p id="thanks">Grazie! Your flowers are on their way.</p>
+        </section>
+
+    </main>
+
+    <footer id="contacts">
+        <h2>Contacts</h2>
+        <p>Via Example 10, Milano</p>
+        <p>Email: ciao@petalsmilano.it</p>
+        <p>
+            <a href="https://instagram.com" target="_blank">Instagram</a>
+            <a href="https://wa.me/390000000000" target="_blank">WhatsApp</a>
+        </p>
+        <p class="copyright">&copy; 2026 Petals Milano</p>
+    </footer>
+
+    <script>
+        const form = document.querySelector("form");
+        const thanks = document.querySelector("#thanks");
+
+        form.addEventListener("submit", function (event) {
+            event.preventDefault();
+            thanks.style.display = "block";
+            form.reset();
+        });
+    </script>
+
+</body>
+</html>
