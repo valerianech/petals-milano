@@ -10,16 +10,125 @@ format:
 
 ## The idea
 
+- In Italy, people buy flowers mostly for special days: 14 February, 8 March, Mother's Day, 2 November
+- The rest of the year, flowers feel like something "for an occasion"
+- **Petals Milano** changes that: flowers for any day, *no reason needed*
+- A small seasonal menu, made to order and delivered by bike, the same day
+
 ## Audience
+
+- Students and young people in Milan, 18–30
+- Many live in shared or rented flats and want them to feel like home
+- They shop online, mostly from their phones
+- They care about style and like to share beautiful things on Instagram
+- Budget matters: bouquets start from €25
+
+## Why flowers?
+
+- To make a rented room feel like home
+- A gift for a friend, no special day needed
+- A small treat for yourself after a long week
+- Beautiful moments to share on Instagram
+
+## The product
+
+- **One bouquet, any day**: the December collection
+  - *First Snow* (€29): white anemones, ranunculus, eucalyptus
+  - *Clementine* (€25): orange ranunculus
+  - *Pomegranate* (€35): deep red anemones
+  - *Frosted Pink* (€29): pink ranunculus, Christmas rose
+- The collection changes every month, with the season
+
+## Subscription
+
+- Fresh flowers at home, automatically
+- **Every week** from €25 · **every 2 weeks** from €27 · **every month** from €29
+- Choose a mood: *soft pastels* or *bright colours*
+- Pause, skip or cancel anytime
+- Free delivery
+
+## Our way
+
+- **Made with taste**: every bouquet designed by hand
+- **Straight from the field**: seasonal flowers from small growers in Liguria and northern Italy
+- **Made to order**: we prepare each bouquet only for you, nothing wasted
+- **By bike, the same day**: order by 2 pm, delivered anywhere in Milano today
 
 ## Design
 
+- Calm, elegant and natural colours: cream [■]{style="color:#f5f1ec; -webkit-text-stroke: 1px #bbb"} · dark green [■]{style="color:#2f4a2b"} · sage [■]{style="color:#e3e9dc"}
+- A handwritten logo: warm and friendly for young people
+- Flower drawings made by me on iPad, for a handmade feel
+- Fonts: **Homemade Apple** (logo), **Fraunces** (headings), **Jost** (text)
+- Inspired by Freddie's Flowers: warm colours and bouquets with names
+- Same style everywhere: website, Instagram posts, avatar and highlights
+
+## Website structure
+
+1. **Header**: handwritten logo and menu
+2. **Hero**: "Fresh flowers, no reason needed." + Order now
+3. **Bouquets**: the December collection
+4. **Subscription** and *How it works* in 3 steps
+5. **In season**: ranunculus, anemones, Christmas rose, eucalyptus
+6. **Our way**, with a photo that fades into the background
+7. **Order form** styled like a letter: *Dear Petals… With love*
+8. **Contacts**: map, address, Instagram, WhatsApp
+
 ## Technology
+
+- **HTML5**: page structure with semantic tags, a form with labels and `required` fields
+- **CSS3**: Flexbox and Grid layout, hover effects, mobile version with `@media`
+- `clamp()`: cards shrink with the window instead of wrapping
+- **Animations**: `@keyframes` on load, `transition` on hover, `IntersectionObserver` on scroll
+- **JavaScript**: order form message and subscription plan selection
+- **Bootstrap Icons**, **Google Fonts**, **OpenStreetMap** map
+- **Git & GitHub Pages**: version control and hosting, MIT licence
+- Valid HTML: **W3C validator**, no errors
 
 ## Promotion
 
+:::: {.columns}
+::: {.column width="55%"}
+- **Instagram** [@petalsmilano](https://www.instagram.com/petalsmilano/)
+  - a 9-post grid in one style
+  - carousels: slide 2 always invites to order
+  - a quiz and care tips to get comments and saves
+  - highlights: How to, Wrapping, Lookbook, Our story, Delivery
+- **WhatsApp** for quick orders
+- **Email newsletter** with each month's collection
+- More posts before the peaks: 14 Feb, 8 March, Mother's Day
+:::
+::: {.column width="45%"}
+![](instagram.png){height="560"}
+:::
+::::
+
 ## Long-term plans
+
+- Online payment and a real order system
+- Collaborations with cafés and concept stores in Isola
+- Seasonal flower workshops: *how to make a bouquet*
+- Subscriptions for offices, studios and restaurants
+- New collections every season: spring, summer, autumn, winter
 
 ## Lessons learnt
 
+- Commit and push after every step: git saves your work
+- Design for the phone first, most of the audience is there
+- Small details make a big difference: icons, hover effects, a letter-style form
+- Keep the menu small and the style consistent across all channels
+
 ## AI use
+
+- I used Claude (AI assistant) to help with some CSS and JavaScript: animations, layout, the map
+- I also used it to design the Instagram posts and highlights
+- The founder photo on Instagram is an AI-generated mock-up
+- I reviewed and tested everything, and I can explain all the code
+
+## Links
+
+- Website: [valerianech.github.io/petals-milano](https://valerianech.github.io/petals-milano)
+- Code: [github.com/valerianech/petals-milano](https://github.com/valerianech/petals-milano)
+- Instagram: [@petalsmilano](https://www.instagram.com/petalsmilano/)
+
+**Grazie!** 🌸

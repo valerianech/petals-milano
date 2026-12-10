@@ -28,7 +28,7 @@
             <img src="imgs/hero.jpg" alt="Soft pink roses, alstroemeria and daisies on a cream background">
             <h2>Fresh flowers, no reason needed.</h2>
             <p>Seasonal bouquets delivered across Milano, the same day.</p>
-            <a href="#order" class="button">Order now</a>
+            <a href="#order" class="button">Order now <i class="bi bi-arrow-right"></i></a>
         </section>
 
         <section id="bouquets">
@@ -161,44 +161,51 @@
         </section>
 
         <section id="our-way">
-            <h2>Our way</h2>
-            <p class="intro">Small details that make every bouquet special.</p>
+            <img src="imgs/made-to-order.jpg" alt="A florist wrapping a bouquet of roses and daisies in kraft paper" class="way-photo">
 
-            <div class="cards">
-                <article>
-                    <span class="way-icon"><i class="bi bi-flower1"></i></span>
-                    <h3>Made with taste</h3>
-                    <p>Every bouquet is designed by hand, with care for every detail.</p>
-                </article>
+            <div class="way-content">
+                <h2>Our way</h2>
+                <p class="intro">Small details that make every bouquet special.</p>
 
-                <article>
-                    <span class="way-icon"><i class="bi bi-geo-alt"></i></span>
-                    <h3>Straight from the field</h3>
-                    <p>Flowers from small growers in northern Italy: fresher, and fairly priced.</p>
-                </article>
+                <div class="cards">
+                    <article>
+                        <span class="way-icon"><i class="bi bi-flower1"></i></span>
+                        <h3>Made with taste</h3>
+                        <p>Every bouquet is designed by hand, with care for every detail.</p>
+                    </article>
 
-                <article>
-                    <span class="way-icon"><i class="bi bi-recycle"></i></span>
-                    <h3>Made to order</h3>
-                    <p>We prepare each bouquet only for you. Nothing wasted.</p>
-                </article>
+                    <article>
+                        <span class="way-icon"><i class="bi bi-geo-alt"></i></span>
+                        <h3>Straight from the field</h3>
+                        <p>Flowers from small growers in northern Italy: fresher, and fairly priced.</p>
+                    </article>
 
-                <article>
-                    <span class="way-icon"><i class="bi bi-bicycle"></i></span>
-                    <h3>By bike, the same day</h3>
-                    <p>Order by 2 pm, we deliver anywhere in Milano today.</p>
-                </article>
+                    <article>
+                        <span class="way-icon"><i class="bi bi-recycle"></i></span>
+                        <h3>Made to order</h3>
+                        <p>We prepare each bouquet only for you. Nothing wasted.</p>
+                    </article>
+
+                    <article>
+                        <span class="way-icon"><i class="bi bi-bicycle"></i></span>
+                        <h3>By bike, the same day</h3>
+                        <p>Order by 2 pm, we deliver anywhere in Milano today.</p>
+                    </article>
+                </div>
             </div>
         </section>
 
         <section id="order">
             <h2>Order your flowers</h2>
 
-            <form>
-                <label for="name">Your name</label>
+            <form class="letter">
+                <span class="stamp" aria-hidden="true"><i class="bi bi-flower2"></i></span>
+                <p class="letter-greeting">Dear Petals,</p>
+
+                <label for="name">My name is</label>
                 <input type="text" id="name" name="name" required>
 
-                <label for="type">How would you like your flowers?</label>
+                <label for="type">I would like</label>
                 <select id="type" name="type">
                     <option value="single">One bouquet</option>
                     <option value="week">Subscription &ndash; every week</option>
@@ -206,7 +213,7 @@
                     <option value="month">Subscription &ndash; every month</option>
                 </select>
 
-                <label for="bouquet">One bouquet: choose your favourite</label>
+                <label for="bouquet">If it&rsquo;s one bouquet, my favourite is</label>
                 <select id="bouquet" name="bouquet">
                     <option>First Snow &ndash; &euro;29</option>
                     <option>Clementine &ndash; &euro;25</option>
@@ -214,19 +221,21 @@
                     <option>Frosted Pink &ndash; &euro;29</option>
                 </select>
 
-                <label for="mood">Subscription: choose your mood</label>
+                <label for="mood">If it&rsquo;s a subscription, my mood is</label>
                 <select id="mood" name="mood">
                     <option>Soft pastels</option>
                     <option>Bright colours</option>
                 </select>
 
-                <label for="date">Delivery date</label>
+                <label for="date">Please bring them on</label>
                 <input type="date" id="date" name="date" required>
 
-                <label for="message">Message for the card</label>
+                <label for="message">And write this on the card</label>
                 <textarea id="message" name="message" rows="3"></textarea>
 
-                <button type="submit" class="button">Send order</button>
+                <p class="letter-signoff">With love,</p>
+
+                <button type="submit" class="button">Send my letter</button>
             </form>
 
             <p id="thanks">Grazie! Your flowers are on their way.</p>
@@ -236,12 +245,22 @@
 
     <footer id="contacts">
         <h2>Contacts</h2>
-        <p>Via Example 10, Milano</p>
-        <p>Email: ciao@petalsmilano.it</p>
-        <p>
-            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
-            <a href="https://wa.me/390000000000" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
-        </p>
+
+        <div class="contacts-row">
+            <div class="contacts-text">
+                <p><i class="bi bi-geo-alt"></i> <a href="https://www.google.com/maps/search/?api=1&amp;query=Via+Pastrengo+14%2C+20159+Milano" target="_blank">Studio: Via Pastrengo 14, 20159 Milano (Isola)</a></p>
+                <p><i class="bi bi-envelope"></i> <a href="mailto:ciao@petalsmilano.it">ciao@petalsmilano.it</a></p>
+                <p><i class="bi bi-bicycle"></i> We deliver by bike across Milano</p>
+                <p><i class="bi bi-instagram"></i> <a href="https://www.instagram.com/petalsmilano/" target="_blank">@petalsmilano</a></p>
+                <p><i class="bi bi-whatsapp"></i> <a href="https://wa.me/393522939597" target="_blank">Message us on WhatsApp</a></p>
+            </div>
+
+            <iframe class="map"
+                src="https://www.openstreetmap.org/export/embed.html?bbox=9.1700%2C45.4790%2C9.2100%2C45.4970&amp;layer=mapnik&amp;marker=45.4876%2C9.1895"
+                title="Map of the Petals Milano studio in Isola, Milano"
+                loading="lazy"></iframe>
+        </div>
+
         <p class="copyright">&copy; 2026 Petals Milano</p>
     </footer>
 

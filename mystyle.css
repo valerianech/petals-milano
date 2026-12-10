@@ -109,6 +109,70 @@ section {
     margin-top: 2.5rem;
 }
 
+/* анимация при загрузке: фото медленно «приближается»,
+   заголовок, текст и кнопка по очереди поднимаются снизу */
+.hero {
+    overflow: hidden;
+}
+
+.hero img {
+    animation: settle 1.8s ease-out both;
+}
+
+.hero h2 {
+    animation: rise 0.9s ease both;
+}
+
+.hero p {
+    animation: rise 0.9s ease 0.3s both;
+}
+
+.hero .button {
+    animation: rise 0.9s ease 0.6s both;
+}
+
+@keyframes settle {
+    from { transform: scale(1.06); }
+    to   { transform: scale(1); }
+}
+
+@keyframes rise {
+    from { opacity: 0; translate: 0 20px; }
+    to   { opacity: 1; translate: 0 0; }
+}
+
+/* круглая кнопка со стрелкой, которая «едет» при наведении */
+.hero .button {
+    display: inline-flex;
+    align-items: center;
+    gap: 0.6rem;
+    padding: 1rem 2.4rem;
+    border-radius: 999px;
+    transition: transform 0.25s ease, box-shadow 0.25s ease, background-color 0.25s ease;
+}
+
+.hero .button:hover {
+    transform: translateY(-3px);
+    box-shadow: 0 8px 20px rgba(47, 74, 43, 0.3);
+}
+
+.hero .button i {
+    transition: transform 0.25s ease;
+}
+
+.hero .button:hover i {
+    transform: translateX(5px);
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .hero img,
+    .hero h2,
+    .hero p,
+    .hero .button {
+        animation: none;
+    }
+}
+
 /* ========== Кнопки ========== */
 
 .button {
@@ -221,7 +285,8 @@ section {
 }
 
 .how-title {
-    margin-top: 3.5rem;
+    margin-top: 4rem;
+    font-size: 2.2rem;   /* такой же размер, как у заголовков разделов */
 }
 
 .steps {
@@ -235,8 +300,8 @@ section {
 }
 
 .steps li {
-    flex: 1 1 220px;
-    max-width: 300px;
+    flex: 1 1 240px;
+    max-width: 320px;
     background-color: #f5f1ec;
     border-radius: 14px;
     padding: 1.8rem 1.4rem;
@@ -247,19 +312,58 @@ section {
     display: inline-flex;
     align-items: center;
     justify-content: center;
-    width: 2.6rem;
-    height: 2.6rem;
+    width: 3.2rem;
+    height: 3.2rem;
     border-radius: 50%;
     background-color: #2f4a2b;
     color: #f5f1ec;
     font-family: 'Fraunces', serif;
-    font-size: 1.2rem;
+    font-size: 1.4rem;
     margin-bottom: 0.8rem;
+    transition: transform 0.3s ease;
 }
 
 .steps strong {
     display: block;
     margin-bottom: 0.3rem;
+    font-size: 1.15rem;
+}
+
+/* при наведении карточка приподнимается, номер увеличивается */
+.steps li {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.steps li:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 10px 24px rgba(47, 74, 43, 0.15);
+}
+
+.steps li:hover .step-number {
+    transform: scale(1.15);
+}
+
+/* при прокрутке шаги появляются по очереди: 1, 2, 3 */
+.steps.animate li {
+    opacity: 0;
+    translate: 0 30px;
+    transition: opacity 0.7s ease, translate 0.7s ease, transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.steps.animate li:nth-child(2) { transition-delay: 0.25s, 0.25s, 0s, 0s; }
+.steps.animate li:nth-child(3) { transition-delay: 0.5s, 0.5s, 0s, 0s; }
+
+.steps.visible li {
+    opacity: 1;
+    translate: 0 0;
+}
+
+@media (prefers-reduced-motion: reduce) {
+    .steps.animate li {
+        opacity: 1;
+        translate: 0 0;
+        transition: none;
+    }
 }
 
 .included {
@@ -321,6 +425,56 @@ section {
     margin: 0 auto;
 }
 
+#our-way {
+    position: relative;
+    overflow: hidden;
+}
+
+/* фото на всю высоту зелёного блока, левая половина */
+.way-photo {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 50%;
+    height: 100%;
+    object-fit: cover;
+    object-position: 45% center;   /* в кадре остаются руки и букет */
+    /* мягкий переход: правый край фото растворяется в зелёном фоне */
+    -webkit-mask-image: linear-gradient(to right, black 70%, transparent 100%);
+    mask-image: linear-gradient(to right, black 70%, transparent 100%);
+}
+
+/* заголовок и карточки — в правой половине */
+.way-content {
+    position: relative;
+    margin-left: 50%;
+}
+
+/* карточки всегда сеткой 2×2 — при узком окне они уменьшаются, а не переносятся */
+.way-content .cards {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: clamp(0.8rem, 2vw, 1.5rem);
+}
+
+.way-content .cards article {
+    padding: clamp(0.8rem, 2vw, 1.8rem) clamp(0.4rem, 1.2vw, 1.5rem);
+}
+
+.way-content h3 {
+    font-size: clamp(1rem, 1.7vw, 1.35rem);
+}
+
+.way-content .cards p {
+    font-size: clamp(0.85rem, 1.2vw, 1rem);
+}
+
+.way-content .way-icon {
+    width: clamp(2.6rem, 4vw, 3.6rem);
+    height: clamp(2.6rem, 4vw, 3.6rem);
+    font-size: clamp(1.1rem, 1.8vw, 1.5rem);
+}
+
 #our-way .cards article {
     background-color: transparent;
     text-align: center;
@@ -337,6 +491,42 @@ section {
     color: #2f4a2b;
     font-size: 1.5rem;
     margin-bottom: 1rem;
+    transition: transform 0.3s ease, background-color 0.3s ease;
+}
+
+/* при наведении на карточку иконка увеличивается и поворачивается */
+#our-way article:hover .way-icon {
+    transform: scale(1.15) rotate(-10deg);
+    background-color: #f5f1ec;
+}
+
+/* анимация при прокрутке: фото выезжает слева, текст справа */
+#our-way.animate .way-photo {
+    opacity: 0;
+    transform: translateX(-60px);
+    transition: opacity 1s ease, transform 1s ease;
+}
+
+#our-way.animate .way-content {
+    opacity: 0;
+    transform: translateX(60px);
+    transition: opacity 1s ease 0.4s, transform 1s ease 0.4s;
+}
+
+#our-way.visible .way-photo,
+#our-way.visible .way-content {
+    opacity: 1;
+    transform: none;
+}
+
+/* для тех, у кого в системе выключены анимации */
+@media (prefers-reduced-motion: reduce) {
+    #our-way.animate .way-photo,
+    #our-way.animate .way-content {
+        opacity: 1;
+        transform: none;
+        transition: none;
+    }
 }
 
 /* ========== Форма ========== */
@@ -375,6 +565,74 @@ form .button {
     color: #2f4a2b;
 }
 
+/* ========== Форма в стиле письма ========== */
+
+.letter {
+    position: relative;
+    max-width: 560px;
+    padding: 3rem 3rem 2.5rem;
+    background-color: #fffdf9;
+    border-radius: 4px;
+    box-shadow: 0 10px 30px rgba(43, 43, 43, 0.12);
+    transform: rotate(-0.6deg);   /* лист лежит чуть наискосок */
+}
+
+.letter-greeting,
+.letter-signoff {
+    font-family: 'Homemade Apple', cursive;
+    font-size: 1.4rem;
+    color: #2f4a2b;
+    margin: 0 0 0.5rem;
+}
+
+.letter-signoff {
+    margin-top: 2rem;
+}
+
+.letter label {
+    font-weight: 400;
+    margin-top: 1.4rem;
+}
+
+/* поля как строчки на линованной бумаге: только линия снизу */
+.letter input,
+.letter select,
+.letter textarea {
+    font-family: 'Jost', sans-serif;
+    font-size: 1.05rem;
+    color: #2f4a2b;
+    background-color: transparent;
+    border: none;
+    border-bottom: 1px solid #b9b2a8;
+    border-radius: 0;
+    padding: 0.6rem 0.2rem;
+}
+
+.letter input:focus,
+.letter select:focus,
+.letter textarea:focus {
+    outline: none;
+    border-bottom: 2px solid #2f4a2b;
+}
+
+/* почтовая марка с цветком в правом верхнем углу */
+.stamp {
+    position: absolute;
+    top: 1.5rem;
+    right: 1.5rem;
+    width: 64px;
+    height: 76px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: #e3e9dc;
+    color: #2f4a2b;
+    font-size: 1.8rem;
+    border: 5px dotted #fffdf9;   /* «зубчики» по краю марки */
+    outline: 1px solid #cfd9c6;
+    transform: rotate(6deg);
+}
+
 /* ========== Подвал ========== */
 
 footer {
@@ -389,9 +647,105 @@ footer a {
     margin: 0 0.6rem;
 }
 
+/* текст слева, карта справа; на телефоне карта уходит вниз */
+.contacts-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2.5rem;
+    justify-content: center;
+    align-items: center;
+    max-width: 1000px;
+    margin: 1.5rem auto 2rem;
+}
+
+.contacts-text {
+    flex: 1 1 280px;
+    text-align: left;
+}
+
+/* каждая строка: иконка фиксированной ширины + текст, всё ровно по левому краю */
+.contacts-text p {
+    display: flex;
+    align-items: center;
+    gap: 0.9rem;
+    margin: 0 0 1rem;
+}
+
+.contacts-text i {
+    width: 1.3rem;
+    font-size: 1.2rem;
+    text-align: center;
+}
+
+.contacts-text a {
+    margin: 0;
+    text-decoration: none;
+}
+
+.contacts-text a:hover {
+    text-decoration: underline;
+}
+
+.map {
+    flex: 1 1 380px;
+    height: 300px;
+    border: none;
+    border-radius: 14px;
+    /* приглушаем яркие цвета карты, чтобы она подходила к палитре сайта */
+    filter: grayscale(0.85) sepia(0.15);
+}
+
 .copyright {
     font-size: 0.85rem;
     opacity: 0.7;
+}
+
+/* ========== Сетки, которые уменьшаются, а не переносятся ========== */
+
+/* все карточки стоят в один ряд и сжимаются вместе с окном */
+.cards,
+.steps {
+    display: grid;
+    grid-auto-flow: column;
+    grid-auto-columns: minmax(0, 1fr);
+    gap: clamp(0.6rem, 1.8vw, 1.5rem);
+}
+
+.steps {
+    max-width: 1000px;
+    margin: 1.5rem auto 0;
+}
+
+.steps li {
+    max-width: none;
+}
+
+/* в Our way остаётся сетка 2×2 */
+.way-content .cards {
+    grid-auto-flow: row;
+}
+
+/* размеры внутри карточек плавно уменьшаются: clamp(минимум, от ширины окна, максимум) */
+.cards article,
+.steps li {
+    padding: clamp(0.8rem, 2vw, 1.8rem) clamp(0.5rem, 1.5vw, 1.5rem);
+}
+
+.cards h3 {
+    font-size: clamp(0.95rem, 1.7vw, 1.35rem);
+}
+
+.cards p,
+.steps li {
+    font-size: clamp(0.8rem, 1.2vw, 1rem);
+}
+
+.bouquet img {
+    height: clamp(120px, 18vw, 260px);
+}
+
+.flower img {
+    height: clamp(60px, 9vw, 120px);
 }
 
 /* ========== Телефон ========== */
@@ -407,6 +761,43 @@ footer a {
 
     .hero img {
         height: 45vh;
+    }
+
+    .way-photo {
+        position: static;
+        display: block;
+        width: 100%;
+        height: 300px;
+        margin-bottom: 1.5rem;
+        -webkit-mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+        mask-image: linear-gradient(to bottom, black 70%, transparent 100%);
+    }
+
+    .way-content {
+        margin-left: 0;
+    }
+
+    /* на телефоне: по две карточки в ряд, тарифы и шаги — по одной */
+    .cards {
+        grid-auto-flow: row;
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    #subscription .cards,
+    .steps {
+        grid-auto-flow: row;
+        grid-template-columns: 1fr;
+    }
+
+    .letter {
+        padding: 2.2rem 1.4rem 2rem;
+        transform: none;
+    }
+
+    .stamp {
+        width: 48px;
+        height: 58px;
+        font-size: 1.3rem;
     }
 
     section {
