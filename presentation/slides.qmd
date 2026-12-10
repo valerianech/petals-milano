@@ -120,9 +120,10 @@ format:
 
 ## AI use
 
-- I used Claude (AI assistant) to help with some CSS and JavaScript: animations, layout, the map
+- I couldn't attend all the classes because I was waiting for my visa, so I used AI (Claude) to study the topics I missed
+- AI helped me with some CSS and JavaScript: animations, layout, the map
+- I generated a photo of myself with flowers with ChatGPT, for the website and Instagram
 - I also used it to design the Instagram posts and highlights
-- The founder photo on Instagram is an AI-generated mock-up
 - I reviewed and tested everything, and I can explain all the code
 
 ## Links
