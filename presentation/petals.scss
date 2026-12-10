@@ -71,9 +71,10 @@ $presentation-font-size-root: 34px;
 }
 
 // more information about me on the title slide
-.reveal .quarto-title-block .institute,
-.reveal .quarto-title-block .date {
-  font-size: 0.6em;
+#title-slide .institute,
+#title-slide .quarto-title-affiliation,
+#title-slide .date {
+  font-size: 0.55em !important;
   color: #5a5a5a;
   margin: 0.2em 0;
 }

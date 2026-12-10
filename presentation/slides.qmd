@@ -4,9 +4,8 @@ subtitle: "Fresh flowers, no reason needed."
 author: "Valeriia Nechaeva"
 institute:
   - "Master's in Public and Corporate Communication · Università degli Studi di Milano"
-  - "From Russia, studied economics in China, now living in Milan"
-  - "I love flowers, and I made this brand from the idea to the website and Instagram"
-date: "Web Communication · December 2026"
+  - "I love flowers, and I made this brand from the idea to the website"
+  - "Web Communication · December 2026"
 format:
   revealjs:
     theme: [default, petals.scss]
