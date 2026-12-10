@@ -1,0 +1,25 @@
+---
+title: "Petals Milano"
+subtitle: "Fresh flowers, no reason needed."
+author: "Valeriia Nechaeva"
+format:
+  revealjs:
+    theme: simple
+    embed-resources: true
+---
+
+## The idea
+
+## Audience
+
+## Design
+
+## Technology
+
+## Promotion
+
+## Long-term plans
+
+## Lessons learnt
+
+## AI use
