@@ -1,0 +1,63 @@
+/*-- scss:defaults --*/
+
+// brand fonts from Google Fonts, the same as on the website
+@import url("https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Fraunces:opsz,wght@9..144,500&family=Jost:wght@400;500&display=swap");
+
+// brand colours
+$petals-cream: #f5f1ec;
+$petals-green: #2f4a2b;
+$petals-sage: #e3e9dc;
+$petals-burgundy: #8e1b2e;
+
+$body-bg: $petals-cream;
+$body-color: #2b2b2b;
+$link-color: $petals-green;
+
+$font-family-sans-serif: "Jost", sans-serif;
+$presentation-heading-font: "Fraunces", serif;
+$presentation-heading-color: $petals-green;
+$presentation-heading-font-weight: 500;
+$presentation-font-size-root: 34px;
+
+/*-- scss:rules --*/
+
+// title slide: handwritten logo like on the website
+.reveal .quarto-title-block .title {
+  font-family: "Homemade Apple", cursive;
+  font-size: 2.6em;
+  line-height: 1.5;
+  text-transform: none;
+}
+
+.reveal .quarto-title-block .subtitle {
+  font-family: "Fraunces", serif;
+  font-style: italic;
+  color: $petals-burgundy;
+}
+
+// a thin sage line under every slide heading
+.reveal h2 {
+  padding-bottom: 0.25em;
+  border-bottom: 3px solid $petals-sage;
+}
+
+// bold words in burgundy, bullets in green
+.reveal strong {
+  color: $petals-burgundy;
+}
+
+.reveal ul li::marker,
+.reveal ol li::marker {
+  color: $petals-green;
+}
+
+// rounded corners on pictures, like the cards on the website
+.reveal img {
+  border-radius: 12px;
+}
+
+// progress bar and controls in the brand colour
+.reveal .progress,
+.reveal .controls {
+  color: $petals-green;
+}

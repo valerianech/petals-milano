@@ -4,7 +4,7 @@ subtitle: "Fresh flowers, no reason needed."
 author: "Valeriia Nechaeva"
 format:
   revealjs:
-    theme: simple
+    theme: [default, petals.scss]
     embed-resources: true
 ---
 
@@ -87,8 +87,6 @@ format:
 
 ## Promotion
 
-:::: {.columns}
-::: {.column width="55%"}
 - **Instagram** [@petalsmilano](https://www.instagram.com/petalsmilano/)
   - a 9-post grid in one style
   - carousels: slide 2 always invites to order
@@ -96,10 +94,16 @@ format:
   - highlights: How to, Wrapping, Lookbook, Our story, Delivery
 - **WhatsApp** for quick orders
 - **Email newsletter** with each month's collection
-- More posts before the peaks: 14 Feb, 8 March, Mother's Day
+- More posts before the peaks: 14 February, 8 March, Mother's Day
+
+## Instagram
+
+:::: {.columns}
+::: {.column width="50%"}
+![](instagram-header.png){height="540"}
 :::
-::: {.column width="45%"}
-![](instagram.png){height="560"}
+::: {.column width="50%"}
+![](instagram.png){height="540"}
 :::
 ::::
 
