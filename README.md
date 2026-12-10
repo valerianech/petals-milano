@@ -51,7 +51,6 @@ I used Claude (Anthropic) as a learning aid during the project:
 - step-by-step explanations of HTML, CSS, JavaScript and Git concepts;
 - debugging hints and code review (for example, a mobile font-size mistake);
 - help organising the repository (moving JS to `script.js`, `.gitignore`);
-- a first draft of this README, which I checked and edited.
 
 I wrote the code of the site myself, step by step, and I can explain every part of it.
 
