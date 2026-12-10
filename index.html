@@ -4,7 +4,7 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Petals Milano</title>
-  <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Libre+Bodoni:wght@500&family=Jost:wght@400;500&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Homemade+Apple&family=Fraunces:opsz,wght,SOFT,WONK@9..144,500,100,1&family=Jost:wght@400;500&display=swap" rel="stylesheet">
     <link rel="stylesheet" href="mystyle.css">
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
 </head>
@@ -30,6 +30,11 @@
             <p>Seasonal bouquets delivered across Milano, the same day.</p>
             <a href="#order" class="button">Order now</a>
         </section>
+
+        <section id="bouquets">
+            <h2>The December collection</h2>
+            <p class="intro">One bouquet, any day. For someone you love, or just for you.</p>
+
             <div class="cards">
                 <article class="bouquet">
                     <img src="imgs/first-snow.jpg" alt="White anemones, ranunculus and eucalyptus">
@@ -69,24 +74,55 @@
 
         <section id="subscription">
             <h2>Flowers, every week or every month</h2>
-            <p class="intro">A new seasonal bouquet at your door, as often as you like. Pause or cancel anytime.</p>
+            <p class="intro">A new seasonal bouquet at your door, as often as you like. Our florist chooses the best flowers of the week, so every delivery is a little surprise.</p>
 
             <div class="cards">
-                <article class="plan">
+                <article class="plan" data-plan="week">
                     <h3>Every week</h3>
+                    <p class="type">For flower lovers</p>
+                    <p>Something new on your table every week.</p>
                     <p class="price">from &euro;25</p>
+                    <a href="#order" class="button plan-button">Choose</a>
                 </article>
 
-                <article class="plan">
+                <article class="plan" data-plan="2weeks">
+                    <p class="badge">Most popular</p>
                     <h3>Every 2 weeks</h3>
+                    <p class="type">The perfect rhythm</p>
+                    <p>Fresh flowers twice a month, for every home.</p>
                     <p class="price">from &euro;27</p>
+                    <a href="#order" class="button plan-button">Choose</a>
                 </article>
 
-                <article class="plan">
+                <article class="plan" data-plan="month">
                     <h3>Every month</h3>
+                    <p class="type">A monthly treat</p>
+                    <p>One special bouquet a month, a small gift to yourself.</p>
                     <p class="price">from &euro;29</p>
+                    <a href="#order" class="button plan-button">Choose</a>
                 </article>
             </div>
+
+            <h3 class="how-title">How it works</h3>
+            <ol class="steps">
+                <li>
+                    <span class="step-number">1</span>
+                    <strong>Choose how often</strong>
+                    Every week, every 2 weeks or every month.
+                </li>
+                <li>
+                    <span class="step-number">2</span>
+                    <strong>Pick your mood</strong>
+                    Soft pastels or bright colours.
+                </li>
+                <li>
+                    <span class="step-number">3</span>
+                    <strong>Our florist does the rest</strong>
+                    A new seasonal bouquet, a little surprise every time.
+                </li>
+            </ol>
+
+            <p class="included">Free delivery &middot; Pause or skip anytime &middot; Cancel in one click</p>
         </section>
 
         <section id="season">
@@ -95,47 +131,60 @@
 
             <div class="cards">
                 <article class="flower">
+                    <img src="imgs/ranunculus.png" alt="Line drawing of a ranunculus">
                     <h3>Ranunculus</h3>
                     <p>Soft layers of petals, like little roses. The star of our winter bouquets.</p>
+                    <p class="colours"><span style="background-color: #ffffff;" title="white"></span><span style="background-color: #f4a259;" title="orange"></span><span style="background-color: #f2b5c4;" title="pink"></span><span style="background-color: #c0392b;" title="red"></span></p>
                 </article>
 
                 <article class="flower">
+                    <img src="imgs/anemones.png" alt="Line drawing of an anemone">
                     <h3>Anemones</h3>
                     <p>Bold colours and a dark heart. Simple and elegant.</p>
+                    <p class="colours"><span style="background-color: #ffffff;" title="white"></span><span style="background-color: #8e1b2e;" title="deep red"></span><span style="background-color: #6b4c9a;" title="purple"></span></p>
                 </article>
 
                 <article class="flower">
+                    <img src="imgs/hellebore.png" alt="Line drawing of a Christmas rose (hellebore)">
                     <h3>Christmas rose</h3>
                     <p>The hellebore blooms in the cold. A quiet, romantic winter flower.</p>
+                    <p class="colours"><span style="background-color: #f3efe6;" title="cream"></span><span style="background-color: #e7b8c4;" title="pink"></span><span style="background-color: #5e2a44;" title="plum"></span></p>
                 </article>
 
                 <article class="flower">
+                    <img src="imgs/eucalyptus.png" alt="Line drawing of a eucalyptus branch">
                     <h3>Eucalyptus</h3>
                     <p>Silver-green leaves with a fresh scent. The perfect winter touch.</p>
+                    <p class="colours"><span style="background-color: #a9bfae;" title="silver green"></span><span style="background-color: #6f8f72;" title="sage"></span></p>
                 </article>
             </div>
         </section>
 
         <section id="our-way">
             <h2>Our way</h2>
+            <p class="intro">Small details that make every bouquet special.</p>
 
             <div class="cards">
                 <article>
+                    <span class="way-icon"><i class="bi bi-flower1"></i></span>
                     <h3>Made with taste</h3>
                     <p>Every bouquet is designed by hand, with care for every detail.</p>
                 </article>
 
                 <article>
+                    <span class="way-icon"><i class="bi bi-geo-alt"></i></span>
                     <h3>Straight from the field</h3>
                     <p>Flowers from small growers in northern Italy: fresher, and fairly priced.</p>
                 </article>
 
                 <article>
+                    <span class="way-icon"><i class="bi bi-recycle"></i></span>
                     <h3>Made to order</h3>
                     <p>We prepare each bouquet only for you. Nothing wasted.</p>
                 </article>
 
                 <article>
+                    <span class="way-icon"><i class="bi bi-bicycle"></i></span>
                     <h3>By bike, the same day</h3>
                     <p>Order by 2 pm, we deliver anywhere in Milano today.</p>
                 </article>
@@ -151,18 +200,24 @@
 
                 <label for="type">How would you like your flowers?</label>
                 <select id="type" name="type">
-                    <option>One bouquet</option>
-                    <option>Subscription &ndash; every week</option>
-                    <option>Subscription &ndash; every 2 weeks</option>
-                    <option>Subscription &ndash; every month</option>
+                    <option value="single">One bouquet</option>
+                    <option value="week">Subscription &ndash; every week</option>
+                    <option value="2weeks">Subscription &ndash; every 2 weeks</option>
+                    <option value="month">Subscription &ndash; every month</option>
                 </select>
 
-                <label for="bouquet">Choose a bouquet</label>
+                <label for="bouquet">One bouquet: choose your favourite</label>
                 <select id="bouquet" name="bouquet">
                     <option>First Snow &ndash; &euro;29</option>
                     <option>Clementine &ndash; &euro;25</option>
                     <option>Pomegranate &ndash; &euro;35</option>
                     <option>Frosted Pink &ndash; &euro;29</option>
+                </select>
+
+                <label for="mood">Subscription: choose your mood</label>
+                <select id="mood" name="mood">
+                    <option>Soft pastels</option>
+                    <option>Bright colours</option>
                 </select>
 
                 <label for="date">Delivery date</label>
@@ -184,8 +239,8 @@
         <p>Via Example 10, Milano</p>
         <p>Email: ciao@petalsmilano.it</p>
         <p>
-            <a href="https://instagram.com" target="_blank"><i class="bi bi-instagram"></i></a>
-            <a href="https://wa.me/390000000000" target="_blank"><i class="bi bi-whatsapp"></i></a>
+            <a href="https://instagram.com" target="_blank" aria-label="Instagram"><i class="bi bi-instagram"></i></a>
+            <a href="https://wa.me/390000000000" target="_blank" aria-label="WhatsApp"><i class="bi bi-whatsapp"></i></a>
         </p>
         <p class="copyright">&copy; 2026 Petals Milano</p>
     </footer>
@@ -198,6 +253,20 @@
             event.preventDefault();
             thanks.style.display = "block";
             form.reset();
+        });
+
+        // Subscription: click on a plan to select it
+        const plans = document.querySelectorAll(".plan");
+        const typeSelect = document.querySelector("#type");
+
+        plans.forEach(function (plan) {
+            plan.addEventListener("click", function () {
+                plans.forEach(function (other) {
+                    other.classList.remove("selected");
+                });
+                plan.classList.add("selected");
+                typeSelect.value = plan.dataset.plan;
+            });
         });
     </script>
 
