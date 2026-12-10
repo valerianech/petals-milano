@@ -2,20 +2,27 @@
 title: "Petals Milano"
 subtitle: "Fresh flowers, no reason needed."
 author: "Valeriia Nechaeva"
+institute:
+  - "Master's in Public and Corporate Communication · Università degli Studi di Milano"
+  - "From Russia, studied economics in China, now living in Milan"
+  - "I love flowers, and I made this brand from the idea to the website and Instagram"
+date: "Web Communication · December 2026"
 format:
   revealjs:
     theme: [default, petals.scss]
+    include-in-header:
+      text: '<link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">'
     embed-resources: true
 ---
 
-## The idea
+## []{.bi .bi-lightbulb} The idea
 
 - In Italy, people buy flowers mostly for special days: 14 February, 8 March, Mother's Day, 2 November
 - The rest of the year, flowers feel like something "for an occasion"
 - **Petals Milano** changes that: flowers for any day, *no reason needed*
 - A small seasonal menu, made to order and delivered by bike, the same day
 
-## Audience
+## []{.bi .bi-people} Audience
 
 - Students and young people in Milan, 18–30
 - Many live in shared or rented flats and want them to feel like home
@@ -23,14 +30,14 @@ format:
 - They care about style and like to share beautiful things on Instagram
 - Budget matters: bouquets start from €25
 
-## Why flowers?
+## []{.bi .bi-flower1} Why flowers?
 
 - To make a rented room feel like home
 - A gift for a friend, no special day needed
 - A small treat for yourself after a long week
 - Beautiful moments to share on Instagram
 
-## The product
+## []{.bi .bi-flower3} The product
 
 - **One bouquet, any day**: the December collection
   - *First Snow* (€29): white anemones, ranunculus, eucalyptus
@@ -39,7 +46,7 @@ format:
   - *Frosted Pink* (€29): pink ranunculus, Christmas rose
 - The collection changes every month, with the season
 
-## Subscription
+## []{.bi .bi-arrow-repeat} Subscription
 
 - Fresh flowers at home, automatically
 - **Every week** from €25 · **every 2 weeks** from €27 · **every month** from €29
@@ -47,14 +54,14 @@ format:
 - Pause, skip or cancel anytime
 - Free delivery
 
-## Our way
+## []{.bi .bi-heart} Our way
 
 - **Made with taste**: every bouquet designed by hand
 - **Straight from the field**: seasonal flowers from small growers in Liguria and northern Italy
 - **Made to order**: we prepare each bouquet only for you, nothing wasted
 - **By bike, the same day**: order by 2 pm, delivered anywhere in Milano today
 
-## Design
+## []{.bi .bi-palette} Design
 
 - Calm, elegant and natural colours: cream [■]{style="color:#f5f1ec; -webkit-text-stroke: 1px #bbb"} · dark green [■]{style="color:#2f4a2b"} · sage [■]{style="color:#e3e9dc"}
 - A handwritten logo: warm and friendly for young people
@@ -63,7 +70,7 @@ format:
 - Inspired by Freddie's Flowers: warm colours and bouquets with names
 - Same style everywhere: website, Instagram posts, avatar and highlights
 
-## Website structure
+## []{.bi .bi-diagram-3} Website structure
 
 1. **Header**: handwritten logo and menu
 2. **Hero**: "Fresh flowers, no reason needed." + Order now
@@ -74,7 +81,72 @@ format:
 7. **Order form** styled like a letter: *Dear Petals… With love*
 8. **Contacts**: map, address, Instagram, WhatsApp
 
-## Technology
+## The website
+
+:::: {.columns}
+::: {.column width="72%"}
+![](site-hero-desktop.jpg){width="100%"}
+
+*On a laptop*
+:::
+::: {.column width="28%"}
+![](site-hero-mobile.jpg){height="440"}
+
+*On a phone*
+:::
+::::
+
+## Bouquets and seasonal flowers
+
+:::: {.columns}
+::: {.column width="50%"}
+![](site-collection.jpg){width="100%"}
+:::
+::: {.column width="50%"}
+![](site-season.jpg){width="100%"}
+:::
+::::
+
+- Four bouquets with names and prices, one menu for the whole month
+- Flower drawings made by me on iPad, with the colours of each flower
+
+## The subscription section
+
+:::: {.columns}
+::: {.column width="55%"}
+![](site-subscription.jpg){height="540"}
+:::
+::: {.column width="45%"}
+- Three plans as cards: **weekly**, **every 2 weeks**, **monthly**
+- Clicking a plan selects it in the order form
+- *How it works* in 3 simple steps: choose, we prepare, enjoy
+- Free delivery for every subscription
+:::
+::::
+
+## The Our way section
+
+![](site-ourway.jpg){width="100%"}
+
+- The photo fills half of the section and fades into the green background
+- Icons grow and turn on hover; the photo and text slide in on scroll
+
+## An order form like a letter
+
+:::: {.columns}
+::: {.column width="50%"}
+![](site-form.jpg){height="560"}
+:::
+::: {.column width="50%"}
+- Starts with *Dear Petals,* and ends with *With love,* in the handwritten font
+- Labels read like a letter: *My name is…*, *Please bring them on…*
+- Fields look like lines on paper
+- A stamp with a flower in the corner
+- After sending: *Grazie! Your flowers are on their way.*
+:::
+::::
+
+## []{.bi .bi-code-slash} Technology
 
 - **HTML5**: page structure with semantic tags, a form with labels and `required` fields
 - **CSS3**: Flexbox and Grid layout, hover effects, mobile version with `@media`
@@ -85,29 +157,32 @@ format:
 - **Git & GitHub Pages**: version control and hosting, MIT licence
 - Valid HTML: **W3C validator**, no errors
 
-## Promotion
+## []{.bi .bi-megaphone} Promotion
 
-- **Instagram** [@petalsmilano](https://www.instagram.com/petalsmilano/)
-  - a 9-post grid in one style
-  - carousels: slide 2 always invites to order
-  - a quiz and care tips to get comments and saves
-  - highlights: How to, Wrapping, Lookbook, Our story, Delivery
-- **WhatsApp** for quick orders
-- **Email newsletter** with each month's collection
-- More posts before the peaks: 14 February, 8 March, Mother's Day
+- **Goal**: show that flowers are for any day, and bring people from Instagram to the website
+- **Instagram first**: my audience is young, visual and always on the phone
+  - one calm style in every post, so the brand is easy to recognise
+  - useful content people save: care tips, *how to make a bouquet*
+  - a quiz to start conversations in the comments
+- **From a post to an order in two clicks**: every carousel ends with *order now* or *subscribe*, then the link in bio or WhatsApp
+- **Measuring results**: Instagram Insights show reach, saves and link clicks
+- **Next steps**: an email newsletter with each month's collection, a discount on the first order, local micro-influencers, more posts before 14 February, 8 March and Mother's Day
 
-## Instagram
+## []{.bi .bi-instagram} Instagram
 
 :::: {.columns}
-::: {.column width="50%"}
-![](instagram-header.png){height="540"}
+::: {.column width="58%"}
+![](instagram-header-laptop.png){width="100%"}
+
+- A professional account, category Florist
+- Bio with the main idea and a link to the website
 :::
-::: {.column width="50%"}
+::: {.column width="42%"}
 ![](instagram.png){height="540"}
 :::
 ::::
 
-## Long-term plans
+## []{.bi .bi-stars} Long-term plans
 
 - Online payment and a real order system
 - Collaborations with cafés and concept stores in Isola
@@ -115,14 +190,16 @@ format:
 - Subscriptions for offices, studios and restaurants
 - New collections every season: spring, summer, autumn, winter
 
-## Lessons learnt
+## []{.bi .bi-journal-check} Lessons learnt
 
-- Commit and push after every step: git saves your work
-- Design for the phone first, most of the audience is there
-- Small details make a big difference: icons, hover effects, a letter-style form
-- Keep the menu small and the style consistent across all channels
+- Everything in this project was new for me: before, I didn't know a website could be built like this, from code
+- Now I understand how a page works: **HTML** for the structure, **CSS** for the design, **JavaScript** for the actions
+- I learnt to use **VS Code**, the terminal, **Git** and **GitHub Pages**, and to put a real website online
+- A website is many small details: colours, fonts, icons, animations, the phone version
+- A brand needs one style everywhere: the website, Instagram and this presentation
+- Now I can build a simple website myself, and I want to keep learning
 
-## AI use
+## []{.bi .bi-cpu} AI use
 
 - I couldn't attend all the classes because I was waiting for my visa, so I used AI (Claude) to study the topics I missed
 - AI helped me with some CSS and JavaScript: animations, layout, the map
@@ -130,7 +207,7 @@ format:
 - I also used it to design the Instagram posts and highlights
 - I reviewed and tested everything, and I can explain all the code
 
-## Links
+## []{.bi .bi-link-45deg} Links
 
 - Website: [valerianech.github.io/petals-milano](https://valerianech.github.io/petals-milano)
 - Code: [github.com/valerianech/petals-milano](https://github.com/valerianech/petals-milano)
