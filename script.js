@@ -1,3 +1,4 @@
+// 1. ФОРМА: отменяем перезагрузку страницы, показываем Grazie!, очищаем поля
  const form = document.querySelector("form");
         const thanks = document.querySelector("#thanks");
 
@@ -7,6 +8,7 @@
             form.reset();
         });
 
+        // 2. ПОДПИСКА: клик по карточке — рамка + этот тариф выбирается в форме
         // Subscription: click on a plan to select it
         const plans = document.querySelectorAll(".plan");
         const typeSelect = document.querySelector("#type");
@@ -21,6 +23,7 @@
             });
         });
 
+        // 3. OUR WAY: анимация, когда раздел появляется на экране (IntersectionObserver)
         // Our way: photo slides in from the left, text from the right,
         // when the section scrolls into view
         const ourWay = document.querySelector("#our-way");
@@ -38,6 +41,7 @@
         observer.observe(ourWay);
 
 
+        // 4. HOW IT WORKS: шаги 1, 2, 3 появляются по очереди при прокрутке
         // How it works: the three steps appear one by one when scrolled into view
         const steps = document.querySelector(".steps");
         steps.classList.add("animate");
