@@ -4,8 +4,8 @@ subtitle: "Fresh flowers, no reason needed."
 author: "Valeriia Nechaeva"
 institute:
   - "Master's in Public and Corporate Communication · Università degli Studi di Milano"
-  - "I love flowers, and I made this brand from the idea to the website"
-  - "Web Communication · December 2026"
+  - "I love flowers, and I made this brand from the idea to the website and Instagram"
+date: "Web Communication · December 2026"
 format:
   revealjs:
     theme: [default, petals.scss]
@@ -158,14 +158,14 @@ format:
 
 ## []{.bi .bi-megaphone} Promotion
 
-- **Goal**: show that flowers are for any day, and bring people from Instagram to the website
-- **Instagram first**: my audience is young, visual and always on the phone
-  - one calm style in every post, so the brand is easy to recognise
-  - useful content people save: care tips, *how to make a bouquet*
-  - a quiz to start conversations in the comments
-- **From a post to an order in two clicks**: every carousel ends with *order now* or *subscribe*, then the link in bio or WhatsApp
-- **Measuring results**: Instagram Insights show reach, saves and link clicks
-- **Next steps**: an email newsletter with each month's collection, a discount on the first order, local micro-influencers, more posts before 14 February, 8 March and Mother's Day
+- **Instagram** [@petalsmilano](https://www.instagram.com/petalsmilano/)
+  - a 9-post grid in one style
+  - carousels: slide 2 always invites to order
+  - a quiz and care tips to get comments and saves
+  - highlights: How to, Wrapping, Lookbook, Our story, Delivery
+- **WhatsApp** for quick orders
+- **Email newsletter** with each month's collection
+- More posts before the peaks: 14 February, 8 March, Mother's Day
 
 ## []{.bi .bi-instagram} Instagram
 
@@ -201,9 +201,8 @@ format:
 ## []{.bi .bi-cpu} AI use
 
 - I couldn't attend all the classes because I was waiting for my visa, so I used AI (Claude) to study the topics I missed
-- AI helped me with some CSS and JavaScript: animations, layout, the map
 - I generated a photo of myself with flowers with ChatGPT, for the website and Instagram
-- I also used it to design the Instagram posts and highlights
+- I also used it to fix bugs
 - I reviewed and tested everything, and I can explain all the code
 
 ## []{.bi .bi-link-45deg} Links
